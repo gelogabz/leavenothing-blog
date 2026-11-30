@@ -5,6 +5,13 @@ pubDate: 2026-09-30
 heroImage: ../../assets/photography/34-branches-at-dusk.jpg
 heroAlt: "Bare tree branches form dark silhouettes against a pale blue and orange dusk sky."
 tags: ["photography", "people", "climate"]
+sources:
+  - title: "Leave No Trace — the seven principles"
+    href: "https://lnt.org/"
+  - title: "Nature Photographers Network"
+    href: "https://www.naturephotographers.net/"
+  - title: "Philippine Clearing House Mechanism"
+    href: "https://phchm.ph/"
 gallery:
   - src: ../../assets/photography/12-holding-sun.jpg
     alt: "A silhouetted hiker holds one hand up as if holding the sun."
@@ -52,5 +59,3 @@ None of this makes anyone a better photographer. It makes them a less harmful on
 The places in these photographs will outlast the photographs. The image is a note, not an achievement. If I do this well, the site will be a record of attention: a ridge before the rain, a flower after it, a shoreline at low tide, a mountain doing nothing for anyone. The pictures are evidence that someone looked.
 
 The rest is up to the place.
-
-*Further reading:* [Leave No Trace](https://lnt.org/), [Nature Photographers Network](https://www.naturephotographers.net/), and [Philippine Clearing House Mechanism](https://phchm.ph/).

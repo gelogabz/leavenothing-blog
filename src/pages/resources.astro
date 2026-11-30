@@ -29,6 +29,31 @@ const groups = [
     ],
   },
   {
+    kind: 'History and heritage',
+    items: [
+      {
+        title: 'National Museum of the Philippines',
+        href: 'https://www.nationalmuseum.gov.ph/',
+        body: 'The national collection, the archaeology and anthropology galleries, and the register of declared cultural treasures.',
+      },
+      {
+        title: 'NHCP — National Historical Commission of the Philippines',
+        href: 'https://nhcp.gov.ph/',
+        body: 'The registry of historic sites and structures, and the markers installed at them. Check the marker text against the record.',
+      },
+      {
+        title: 'NCCA — National Commission for Culture and the Arts',
+        href: 'https://www.ncca.gov.ph/',
+        body: 'Cultural policy and heritage declarations, including the petitions that decide what counts as a national treasure.',
+      },
+      {
+        title: 'Official Gazette of the Republic of the Philippines',
+        href: 'https://www.officialgazette.gov.ph/',
+        body: 'The official record of republic acts, executive orders, and proclamations. Where a legal claim can actually be checked.',
+      },
+    ],
+  },
+  {
     kind: 'Data and monitoring',
     items: [
       {
@@ -98,7 +123,7 @@ const groups = [
       },
       {
         title: 'BirdLife International — Philippines',
-        href: 'https://www.birdlife.org/',
+        href: 'https://www.birdlife.org/country/philippines/',
         body: 'Important Bird and Biodiversity Areas, plus status updates on threatened Philippine birds.',
       },
     ],
@@ -108,7 +133,7 @@ const groups = [
 
 <BaseLayout
   title="Resources"
-  description="A short, working list of Philippine environment sources: government agencies, data platforms, conservation organisations, and field practice."
+  description="A short, working list of Philippine sources: government agencies, heritage bodies, data platforms, conservation organisations, and field practice."
 >
   <header class="page-head">
     <div class="shell page-head-inner">
@@ -116,8 +141,9 @@ const groups = [
         <h1>A working list.</h1>
       </div>
       <p class="page-deck">
-        The sources I actually use when writing about Philippine nature. Not exhaustive, not
-        sponsored, and updated when something better turns up.
+        The sources I actually use when writing about Philippine nature, history, and the
+        built environment. Not exhaustive, not sponsored, and updated when something better
+        turns up.
       </p>
     </div>
   </header>
@@ -137,7 +163,6 @@ const groups = [
           <div class="resource-list">
             {group.items.map((item) => (
               <div class="resource-item">
-                <span class="resource-kind">External link</span>
                 <h3><a href={item.href} target="_blank" rel="noopener noreferrer">{item.title}</a></h3>
                 <p>{item.body}</p>
               </div>
@@ -154,12 +179,12 @@ const groups = [
         <h2>Check the date before you cite it.</h2>
         <p>
           Environmental data ages quickly. Forest loss figures, protected area boundaries, and
-          species status change. Where an essay makes a factual claim, the source and year are
-          in the text.
+          species status change. Where an essay draws on outside sources, they are listed at
+          the end of the piece.
         </p>
         <p>
           If something here is out of date or wrong, <a href={url('/contact/')}>tell me</a>. Corrections
-          are noted at the bottom of the affected essay.
+          are made in the text, and the essay is re-dated under its title.
         </p>
       </div>
       <div class="split-body">

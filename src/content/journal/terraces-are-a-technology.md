@@ -5,6 +5,13 @@ pubDate: 2026-10-28
 heroImage: ../../assets/photography/06-terraces.jpg
 heroAlt: "Terraced slopes catch sunrise light below the dark silhouette of a pine branch."
 tags: ["people", "philippines", "climate"]
+sources:
+  - title: "UNESCO — Rice Terraces of the Philippine Cordilleras"
+    href: "https://whc.unesco.org/en/list/722/"
+  - title: "FAO — Globally Important Agricultural Heritage Systems"
+    href: "https://www.fao.org/giahs/en/"
+  - title: "Provincial Government of Ifugao"
+    href: "https://www.ifugao.gov.ph/"
 gallery:
   - src: ../../assets/photography/14-one-palm.jpg
     alt: "A single coconut palm stands above sunlit grass with blue hills behind."
@@ -48,5 +55,3 @@ Conservation is not always a fence. Sometimes it is a practice: a way of moving 
 That is a more useful model than pristine wilderness. The Philippines is full of landscapes that people have shaped and kept alive. The question is whether a landscape can keep being lived in, which is harder than the question of whether humans belong in nature, and more useful.
 
 The terraces are one answer, and they are still being worked out. The walls stand because people keep showing up to fix them.
-
-*Further reading:* [UNESCO — Rice Terraces of the Philippine Cordilleras](https://whc.unesco.org/en/list/722/), [FAO — Globally Important Agricultural Heritage Systems](https://www.fao.org/giahs/en/), and the [Ifugao Rice Terraces restoration work](https://www.ifugao.gov.ph/).

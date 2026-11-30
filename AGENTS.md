@@ -81,7 +81,7 @@ src/lib/images.ts     shared image width ladder + quality
 src/lib/base-path.ts  pure base-path helpers (applyBase/removeBase)
 src/lib/url.ts        base-aware link helpers, reads import.meta.env
 src/styles/global.css design tokens + all styles
-src/assets/photography/ 69 source JPGs
+src/assets/photography/ 90 source JPGs
 test/                 node:test unit tests (npm test)
 ```
 
@@ -154,6 +154,9 @@ because the base becomes `''`.
 - Hero and gallery images are imported from `src/assets/photography/` with relative paths.
 - Alt text is mandatory and describes the image, not the caption. Captions are optional and
   editorial.
+- `sources` is an optional array of `{ title, href }`. The post template renders it as a
+  Sources block at the end of the essay; the resources page promises it, so fill it in.
+  Never link Wikipedia.
 
 ## Writing style
 

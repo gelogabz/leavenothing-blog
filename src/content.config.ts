@@ -15,6 +15,14 @@ const journal = defineCollection({
       heroAlt: z.string(),
       tags: z.array(z.string()).default([]),
       draft: z.boolean().default(false),
+      sources: z
+        .array(
+          z.object({
+            title: z.string(),
+            href: z.url(),
+          })
+        )
+        .default([]),
       gallery: z
         .array(
           z.object({

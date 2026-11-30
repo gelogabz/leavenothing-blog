@@ -5,6 +5,13 @@ pubDate: 2026-11-10
 heroImage: ../../assets/photography/23-low-tide.jpg
 heroAlt: "A wide tidal flat reflects an orange sunset beneath heavy, dark clouds."
 tags: ["coasts", "climate", "people"]
+sources:
+  - title: "Save Philippine Seas"
+    href: "https://www.savephilippineseas.org/"
+  - title: "Oceana Philippines"
+    href: "https://ph.oceana.org/"
+  - title: "Marine Conservation Philippines"
+    href: "https://www.marineconservationphilippines.org/"
 gallery:
   - src: ../../assets/photography/03-last-light.jpg
     alt: "The sun sets over a calm sea, with footprints leading along the wet sand."
@@ -46,5 +53,3 @@ That is why the shoreline feels like a record. Every tide writes a new layer, an
 A cleanup that weighs and records what it collects is worth more than one that only fills bags, because the data turns into a policy argument. Buying fewer disposable things, especially sachets and single-use bottles, is unglamorous and more effective than a beach photograph. Mangrove and beach-forest restoration works best when local communities lead it and the right species goes in the right zone; planting the wrong one can do more harm than good. Where the waste goes is worth knowing, because in many coastal towns the answer is the sea, collection being incomplete. And sewage, drainage, and waste systems are conservation, however little they look like it.
 
 The shoreline will remember what we do. It will also remember what we fail to build.
-
-*Further reading:* [Save Philippine Seas](https://www.savephilippineseas.org/), [Oceana Philippines](https://ph.oceana.org/), and [Marine Conservation Philippines](https://www.marineconservationphilippines.org/).

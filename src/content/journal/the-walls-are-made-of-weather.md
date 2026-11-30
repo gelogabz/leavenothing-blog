@@ -5,6 +5,15 @@ pubDate: 2026-11-26
 heroImage: ../../assets/photography/40-daraga-church-mayon.jpg
 heroAlt: "The dark volcanic-stone facade and bell tower of Daraga Church, with Mayon volcano rising under heavy cloud behind it."
 tags: ["architecture", "philippines", "people", "climate"]
+sources:
+  - title: "National Museum of the Philippines — Daraga Church"
+    href: "https://www.nationalmuseum.gov.ph/2022/09/29/built-tradition-of-the-church-of-nuestra-senora-de-la-porteria-daraga-church-albay/"
+  - title: "National Historical Commission of the Philippines"
+    href: "https://nhcp.gov.ph/"
+  - title: "Basilica Minore del Santo Nino de Cebu"
+    href: "https://santoninodecebubasilica.org/basilica-history"
+  - title: "Municipality of Barcelona, Sorsogon"
+    href: "https://barcelona.sorsogon.gov.ph/history-of-barcelona"
 gallery:
   - src: ../../assets/photography/36-basilica-santo-nino-cebu.jpg
     alt: "The white stone flank of the Basilica del Santo Niño in Cebu City, with dark louvered windows and a red-tiled bell tower."

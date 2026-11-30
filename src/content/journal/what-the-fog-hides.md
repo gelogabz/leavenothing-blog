@@ -5,6 +5,13 @@ pubDate: 2026-11-24
 heroImage: ../../assets/photography/05-pines-in-fog.jpg
 heroAlt: "Tall pine trunks and branches fading into thick fog above golden grass."
 tags: ["forests", "philippines", "climate"]
+sources:
+  - title: "DENR — Department of Environment and Natural Resources"
+    href: "https://denr.gov.ph/"
+  - title: "Global Forest Watch"
+    href: "https://www.globalforestwatch.org/"
+  - title: "Forest Foundation Philippines"
+    href: "https://www.forestfoundation.ph/"
 gallery:
   - src: ../../assets/photography/11-morning-sun.jpg
     alt: "The sun burning through a bank of morning cloud, with dark plants silhouetted below."
@@ -50,5 +57,3 @@ Hikers in these mountains usually get told the same things: stay on the trail, p
 Downstream, the connection is more direct. The water in the tap and the water in the forest are the same water. The trees are part of the city's plumbing, and so is the fog.
 
 Groups mapping watersheds and forest cover are doing the long, boring, necessary work. The fog will keep hiding it. The water still arrives.
-
-*Further reading:* [DENR](https://denr.gov.ph/), [Global Forest Watch](https://www.globalforestwatch.org/), and the [Forest Foundation Philippines](https://www.forestfoundation.ph/).

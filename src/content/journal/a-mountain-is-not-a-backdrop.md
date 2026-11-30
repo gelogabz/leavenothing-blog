@@ -5,6 +5,11 @@ pubDate: 2026-11-18
 heroImage: ../../assets/photography/30-mayon-clear.jpg
 heroAlt: "A clear view of the near-perfect cone of Mayon volcano under a grey sky."
 tags: ["photography", "people", "philippines"]
+sources:
+  - title: "PHIVOLCS — volcano and earthquake bulletins"
+    href: "https://www.phivolcs.dost.gov.ph/"
+  - title: "Leave No Trace — the seven principles"
+    href: "https://lnt.org/"
 gallery:
   - src: ../../assets/photography/29-mayon-cloud.jpg
     alt: "Mayon volcano rises as a dark cone above a low bank of clouds, with forest in the foreground."
@@ -46,5 +51,3 @@ The mountain was doing something long before anyone arrived and will keep doing 
 What is worth noticing is what is actually there: the volcanic soil, the orchids on the lava, the farmers who know which slope is safe this month, the birds that arrive after the rain. A place is left as capable of continuing as it was found.
 
 Mayon has been doing this since before there were cameras. It will keep doing it, and the photograph will be a very small thing that happened once.
-
-*Further reading:* [PHIVOLCS](https://www.phivolcs.dost.gov.ph/) for volcano bulletins, and [Leave No Trace](https://lnt.org/) for the practical version of this ethic.

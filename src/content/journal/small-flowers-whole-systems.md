@@ -5,6 +5,13 @@ pubDate: 2026-10-14
 heroImage: ../../assets/photography/27-rain-lilies.jpg
 heroAlt: "White rain lilies with yellow centres bloom along a wet stone path."
 tags: ["wildlife", "philippines", "photography"]
+sources:
+  - title: "iNaturalist"
+    href: "https://www.inaturalist.org/"
+  - title: "eBird"
+    href: "https://ebird.org/home"
+  - title: "Philippine Native Plants Conservation Society"
+    href: "https://www.pnpcsi.org/"
 gallery:
   - src: ../../assets/photography/32-water-lily.jpg
     alt: "A single white water lily opens among large green lily pads."
@@ -50,5 +57,3 @@ The edge of any ordinary walk is worth a look. The crack in the pavement, the ba
 No mountain or national park is required. A few square metres and the willingness to be slowed down are enough.
 
 The rain lilies will not wait. They will come back after the next rain.
-
-*Further reading:* [iNaturalist](https://www.inaturalist.org/), [eBird](https://ebird.org/home), and [Philippine Native Plants Conservation Society](https://www.pnpcsi.org/).

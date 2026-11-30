@@ -130,6 +130,24 @@ const heroUrl = new URL(post.data.heroImage.src, Astro.site ?? Astro.url).href;
         )
       }
 
+      {
+        post.data.sources.length > 0 && (
+          <section class="post-sources" aria-labelledby="sources-title">
+            <h2 id="sources-title">Sources</h2>
+            <ul>
+              {post.data.sources.map((source) => (
+                <li>
+                  <a href={source.href} target="_blank" rel="noopener noreferrer">
+                    {source.title}
+                    <span class="sr-only"> (opens in a new tab)</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )
+      }
+
       <footer class="post-end">
         <ul class="tag-row" aria-label="Topics">
           {

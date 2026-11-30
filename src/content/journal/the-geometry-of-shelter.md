@@ -5,6 +5,9 @@ pubDate: 2026-11-26
 heroImage: ../../assets/photography/13-nmnh-tree-of-life.jpg
 heroAlt: "Steel branches and glass panels of the Tree of Life dome seen from below, with pale blue sky showing through the gaps."
 tags: ["architecture", "philippines", "people", "climate"]
+sources:
+  - title: "National Museum of the Philippines — National Museum of Natural History"
+    href: "https://www.nationalmuseum.gov.ph/our-museums/national-museum-of-natural-history/"
 gallery:
   - src: ../../assets/photography/28-sorsogon-arena.jpg
     alt: "The curved white facade of the Sorsogon Sports Arena, its arches stacked in tiers beneath a heavy grey sky."

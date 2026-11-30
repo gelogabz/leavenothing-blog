@@ -28,17 +28,19 @@ Current state of the rebuilt Astro site. Replaces the 2022 static HTML/Bootstrap
 | Mobile menu | Done | `Header.astro` |
 | Hero entrance animation (single, home only) | Done | `global.css` |
 | Shared image width ladder + single quality | Done | `src/lib/images.ts` |
+| Per-essay `sources` field, rendered as a Sources block | Done | `content.config.ts`, `[slug].astro` |
 | Unit tests for base-path helpers | Done | `test/base-path.test.ts` (`npm test`) |
 | Footer cross-link to the portfolio | Done | `Footer.astro` — links to `gelogabz.github.io/gelobaring-intro/` |
 
 ## Content
 
-- 10 essays, original copy; six carry a 3-image gallery, the rest carry one, seven, eight, and nine.
-- 69 photographs with alt text, captions, and topic classification.
+- 11 essays, original copy; six carry a 3-image gallery, the rest carry one, seven, eight, nine,
+  and ten.
+- 90 photographs with alt text, captions, and topic classification.
 - Topic metadata for 8 subjects: forests, coasts, wildlife, climate, people, photography,
   philippines, architecture.
-- Photography filters for 11 subjects: mountains, forest, coast, water, plants, people, pets,
-  flowers, built, churches, sky.
+- Photography filters for 12 subjects: mountains, forest, coast, water, plants, people, pets,
+  flowers, built, churches, history, sky.
 - Resources: 16 external links across government, data, organisations, and practice.
 
 ## Removed from the legacy site

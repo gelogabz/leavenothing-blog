@@ -5,6 +5,11 @@ pubDate: 2026-11-27
 heroImage: ../../assets/photography/64-morning-glory-catanduanes.jpg
 heroAlt: "A field of pink beach morning glory in bloom runs to the edge of a grey sea under cloud."
 tags: ["wildlife", "philippines", "photography"]
+sources:
+  - title: "RHS — how to grow bougainvillea"
+    href: "https://www.rhs.org.uk/plants/bougainvillea/growing-guide"
+  - title: "Iowa State University Extension — growing hydrangeas"
+    href: "https://yardandgarden.extension.iastate.edu/how-to/growing-hydrangeas-iowa"
 gallery:
   - src: ../../assets/photography/27-rain-lilies.jpg
     alt: "White rain lilies with yellow centres bloom along a wet stone path."

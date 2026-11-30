@@ -1546,6 +1546,32 @@ a.tag:hover {
   font-size: 0.68rem;
 }
 
+.post-sources {
+  grid-column: 2;
+  margin-top: 3rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.post-sources h2 {
+  color: var(--muted);
+  font-family: var(--font-sans);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.post-sources ul {
+  margin-top: 0.85rem;
+  display: grid;
+  gap: 0.5rem;
+  list-style: none;
+}
+
+.post-sources a {
+  color: var(--text-2);
+  font-size: 0.92rem;
+}
+
 .post-end {
   grid-column: 2;
   margin-top: 3rem;
@@ -1898,14 +1924,6 @@ a.tag:hover {
   line-height: 1.5;
 }
 
-.resource-item .resource-kind {
-  display: block;
-  margin-bottom: 0.45rem;
-  color: var(--muted);
-  font-size: 0.8rem;
-  font-weight: 600;
-}
-
 .contact-grid {
   display: grid;
   grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
@@ -2217,6 +2235,7 @@ a.tag:hover {
 
   .prose,
   .post-gallery,
+  .post-sources,
   .post-end {
     grid-column: 1;
   }
