@@ -17,9 +17,9 @@ gallery:
     caption: "The reason to stop walking."
 ---
 
-Mayon has a shape that does most of the work for you. The cone is almost geometric. Put it behind a beach, a coconut palm, a laundry line, a dog — it still reads. This is why it shows up in so many photographs, including some of mine.
+Mayon has a shape that does most of the work for you. The cone is almost geometric. Put it behind a beach, a coconut palm, a laundry line, a dog, and it still reads. This is why it shows up in so many photographs, including some of mine.
 
-But a mountain is not a backdrop. It is a volcano, a watershed, a hazard zone, a farm, a weather system, and a large piece of geology that does not care whether the light is good.
+It is a volcano, a watershed, a hazard zone, a farm, and a weather system at the same time. It is also a large piece of geology that does not care whether the light is good.
 
 ## The photograph is the smallest part
 
@@ -27,30 +27,24 @@ The best-known view of Mayon is from the plains around Legazpi, where the cone r
 
 The less photogenic story is the one that matters. Mayon is one of the most active volcanoes in the Philippines. Its slopes are farmed. Its base is densely settled. Its eruptions force evacuations. The permanent danger zone is not a suggestion.
 
-When a place becomes an image, it is easy to forget that it is also a place where people live. The photograph flattens the risk. The cone looks permanent. The farms look picturesque. The evacuation centres are out of frame.
+When a place becomes an image, it is easy to forget that it is also a place where people live. The photograph flattens the risk. The cone looks permanent. The farms look tended and calm. The evacuation centres are out of frame.
 
 ## Travel lightly, and listen
 
-There is a version of hiking photography that treats the mountain as a stage and the people on it as extras. I have made those pictures too. They are not evil, but they are incomplete.
+A lot of hiking photography treats the mountain as a stage and the people on it as extras. I have made those pictures too. They leave most of the place out.
 
-A better practice is slower:
+The practice that holds up is slower. People get asked before they are photographed, especially in their homes or fields. Drones stay away from wildlife, villages, and eruption zones unless someone has given permission. A trail closed for rehabilitation is left closed. Fragile sites and nesting areas go ungeotagged. And everything carried in comes out, including the things that were sold as biodegradable.
 
-- Ask before photographing people, especially in their homes or fields.
-- Do not fly drones over wildlife, villages, or eruption zones without permission.
-- Respect closures. A trail closed for rehabilitation is not a challenge.
-- Do not geotag fragile sites, nesting areas, or places that are already overrun.
-- Carry out everything you carry in, including the things you thought were biodegradable.
-
-The last one is not a metaphor. Orange peels, apple cores, and "compostable" wrappers do not belong in a forest that is not your garden.
+Orange peels, apple cores, and "compostable" wrappers do not belong in a forest that is not a garden.
 
 ## The mountain does not need a caption
 
-There is a particular kind of outdoor content that turns every view into a personal achievement: summit reached, weather conquered, light captured. It is understandable. Hiking is hard, and the view feels earned.
+A lot of outdoor content turns every view into a personal achievement: summit reached, weather conquered, light captured. Hiking is hard, and the view feels earned. I understand the impulse.
 
-But the mountain was doing something long before you arrived and will keep doing it after you leave. The photograph is a record of a brief meeting. It is not the point of the meeting.
+The mountain was doing something long before anyone arrived and will keep doing it after everyone leaves. The photograph is a record of a brief meeting. It is not the point of the meeting.
 
-The point is to notice what is there: the volcanic soil, the orchids on the lava, the farmers who know which slope is safe this month, the birds that arrive after the rain. The point is to leave the place as capable of continuing as you found it.
+What is worth noticing is what is actually there: the volcanic soil, the orchids on the lava, the farmers who know which slope is safe this month, the birds that arrive after the rain. A place is left as capable of continuing as it was found.
 
-Mayon does not need us to make it beautiful. It needs us to stop treating it as scenery.
+Mayon has been doing this since before there were cameras. It will keep doing it, and the photograph will be a very small thing that happened once.
 
 *Further reading:* [PHIVOLCS](https://www.phivolcs.dost.gov.ph/) for volcano bulletins, and [Leave No Trace](https://lnt.org/) for the practical version of this ethic.
