@@ -81,7 +81,7 @@ src/lib/images.ts     shared image width ladder + quality
 src/lib/base-path.ts  pure base-path helpers (applyBase/removeBase)
 src/lib/url.ts        base-aware link helpers, reads import.meta.env
 src/styles/global.css design tokens + all styles
-src/assets/photography/ 90 source JPGs
+src/assets/photography/ 97 source JPGs
 test/                 node:test unit tests (npm test)
 ```
 

@@ -17,6 +17,7 @@ export const PHOTO_TOPICS = {
   built: 'Built',
   churches: 'Churches',
   history: 'History',
+  celebrations: 'Celebrations',
   sky: 'Sky',
 } as const;
 
@@ -581,6 +582,47 @@ const meta: PhotoMeta[] = [
     alt: 'A dark volcanic-stone ruin bearing a historical plaque, with Mayon volcano under cloud behind it.',
     caption: 'The Church of Cagsaua, buried in 1814.',
     topic: 'history',
+  },  {
+    file: '91-christmas-tree-parol.jpg',
+    alt: 'A Christmas tree covered in warm white lights, topped by a blue-white star, with a Philippine flag beside it.',
+    caption: 'The plaza tree.',
+    topic: 'celebrations',
+  },
+  {
+    file: '92-christmas-tree-plaza.jpg',
+    alt: 'A lattice Christmas tree lit from within, with a woman in a magenta dress walking past at dusk.',
+    caption: 'Half past six, and the plaza is already busy.',
+    topic: 'celebrations',
+  },
+  {
+    file: '93-christmas-tree-rizal.jpg',
+    alt: 'A lit Christmas tree beside a statue of Jose Rizal and a Philippine flag, under a deep blue evening sky.',
+    caption: 'Rizal, standing his usual shift.',
+    topic: 'celebrations',
+  },
+  {
+    file: '94-christmas-lights-arch.jpg',
+    alt: 'Blue fairy lights hanging in dense curtains above a cluster of balloons, with figures silhouetted below.',
+    caption: 'Balloons tied off under the arch at the gate.',
+    topic: 'celebrations',
+  },
+  {
+    file: '95-church-lights-christmas.jpg',
+    alt: 'A church facade outlined entirely in white lights at night, with a crowd gathered at the gate below.',
+    caption: 'The parish church, lit to the cross.',
+    topic: 'celebrations',
+  },
+  {
+    file: '96-lechon-new-year.jpg',
+    alt: 'Six pigs turning on bamboo spits over glowing charcoal in a backyard, with houses and banana plants behind.',
+    caption: 'Six pigs, on the last afternoon of the year.',
+    topic: 'celebrations',
+  },
+  {
+    file: '97-barayle-covered-court.jpg',
+    alt: 'A crowd silhouetted at night in a covered court, backlit by red and white light from the hall.',
+    caption: 'A barayle in the municipal hall.',
+    topic: 'celebrations',
   },
 ];
 

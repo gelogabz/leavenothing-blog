@@ -34,13 +34,12 @@ Current state of the rebuilt Astro site. Replaces the 2022 static HTML/Bootstrap
 
 ## Content
 
-- 11 essays, original copy; six carry a 3-image gallery, the rest carry one, seven, eight, nine,
-  and ten.
-- 90 photographs with alt text, captions, and topic classification.
+- 12 essays, original copy; gallery counts run from none to ten.
+- 97 photographs with alt text, captions, and topic classification.
 - Topic metadata for 8 subjects: forests, coasts, wildlife, climate, people, photography,
   philippines, architecture.
-- Photography filters for 12 subjects: mountains, forest, coast, water, plants, people, pets,
-  flowers, built, churches, history, sky.
+- Photography filters for 13 subjects: mountains, forest, coast, water, plants, people, pets,
+  flowers, built, churches, history, celebrations, sky.
 - Resources: 16 external links across government, data, organisations, and practice.
 
 ## Removed from the legacy site

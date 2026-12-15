@@ -16,7 +16,7 @@ in `src/lib/base-path.ts` (unit-tested by `npm test`).
 | `/journal/[slug]/` | `src/pages/journal/[slug].astro` | Essay: hero image, TOC, prose, gallery, tags, prev/next, related |
 | `/tags/[tag]/` | `src/pages/tags/[tag].astro` | One page per tag used by a published post |
 | `/topics/` | `src/pages/topics/index.astro` | Topic index with counts + latest essays |
-| `/photography/` | `src/pages/photography.astro` | Filterable 90-photo archive with lightbox |
+| `/photography/` | `src/pages/photography.astro` | Filterable 97-photo archive with lightbox |
 | `/about/` | `src/pages/about.astro` | Author, purpose, working principles, collaboration |
 | `/resources/` | `src/pages/resources.astro` | Government, history and heritage, data, organisations, practice |
 | `/contact/` | `src/pages/contact.astro` | Email + form; without an endpoint, the form composes a readable mailto |
@@ -27,10 +27,11 @@ in `src/lib/base-path.ts` (unit-tested by `npm test`).
 
 ## Content inventory
 
-Eleven essays, all illustrated with the author's photographs:
+Twelve essays, all illustrated with the author's photographs:
 
 | Post | Date | Tags | Hero |
 |---|---|---|---|
+| `christmas-without-a-queue` | 2026-12-16 | people, philippines | 91-christmas-tree-parol |
 | `everything-came-from-somewhere` | 2026-12-01 | philippines, people, architecture | 82-philippine-flag |
 | `the-dogs-never-asked-permission` | 2026-11-28 | people, philippines, coasts | 46-dog-beach-walk-sunset |
 | `a-flower-is-a-tool` | 2026-11-27 | wildlife, philippines, photography | 64-morning-glory-catanduanes |
@@ -48,13 +49,13 @@ prototype content; no legacy text was carried over verbatim except the name and 
 
 ## Photography
 
-90 photographs from the author's own archive. Subjects:
+97 photographs from the author's own archive. Subjects:
 mountain ridges and cloud inversions, pine forest, rice terraces, crater and volcanic lakes,
 Mayon, tidal flats, beaches, rain lilies and water lilies, hikers, and a few built scenes
 (the Tree of Life dome at the National Museum of Natural History, the Sorsogon Sports Arena), nine churches across Cebu, Cagayan, Siquijor, Albay, and Sorsogon, and a growing set of pets and flowers.
 
 Alt text and captions are stored in `src/data/photos.ts`. Gallery topics: mountains, forest,
-coast, water, plants, people, pets, flowers, built, churches, history, sky.
+coast, water, plants, people, pets, flowers, built, churches, history, celebrations, sky.
 
 ## Design system
 
