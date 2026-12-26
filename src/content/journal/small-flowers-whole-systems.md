@@ -32,15 +32,15 @@ Ordinary is where most ecology happens.
 
 Conservation tends to focus on the big and the rare: the eagle, the tarsier, the whale shark, the last patch of old-growth forest. Those species matter. They are also easier to fundraise for.
 
-The ordinary plants and insects are the working majority. They hold soil, cycle nutrients, feed pollinators, and provide the base of food webs. A roadside patch of rain lilies is a small habitat and a pollen source, and a reminder that "nature" is not somewhere else.
+The ordinary plants and insects are the working majority. They hold soil, cycle nutrients, feed pollinators, and provide the base of food webs. A roadside patch of rain lilies is a small habitat, a pollen source, and a reminder that "nature" is not somewhere else.
 
-In cities and towns, these edge spaces are often the only continuous green. A strip of weeds between a wall and a pavement is a small habitat. The mown lawn beside it is mostly grass. The plants are doing ecological work whether or not anyone notices.
+In cities and towns, these edge spaces are often the only continuous green. A strip of weeds between a wall and a pavement is a small habitat, while the mown lawn beside it is mostly grass. Both are doing ecological work whether or not anyone notices.
 
 ## Look closer, then look it up
 
-The cheapest conservation practice is also the easiest: notice something, then learn its name. Photograph the flower, the leaf, and the habit. Note the place and date. Upload it to a citizen-science platform like iNaturalist or eBird. Ask a local expert or a community group when the identification is uncertain. A photograph is enough. The plant does not need to be picked.
+The cheapest conservation practice is also the easiest: notice something, then learn its name. Photograph the flower, leaf, and habit; note the place and date; upload it to a citizen-science platform like iNaturalist or eBird. If the identification is uncertain, ask a local expert or a community group. A photograph is enough. The plant does not need to be picked.
 
-Naming is not the same as knowing, but it is a start. Once you know a plant is a host for a particular butterfly, or that a bird depends on a particular fruit, the landscape stops being a green background and becomes a set of relationships.
+Naming is not the same as knowing, but it is a start. Once you know a plant is a host for a particular butterfly, or that a bird depends on a particular fruit, the greenery stops being a background and becomes a set of relationships.
 
 > Attention is the first tool. The camera is optional.
 
@@ -48,7 +48,7 @@ Naming is not the same as knowing, but it is a start. Once you know a plant is a
 
 A lot of urban and roadside "improvement" is removal. We cut the weeds, mow the flowers, spray the edges, and replace them with paving or ornamental species that support little. The result can look neat and be ecologically poorer.
 
-Not every patch of weeds is a treasure. Some are invasive. Some are hazardous. But the default assumption that tidy is better is worth questioning. A little mess is often a functioning habitat.
+Not every patch of weeds is a treasure; some are invasive, and some are hazardous. But the default assumption that tidy is better is worth questioning. A little mess is often a functioning habitat.
 
 ## A small practice
 

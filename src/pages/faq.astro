@@ -7,7 +7,7 @@ const faqs = [
   {
     question: 'What is LeaveNothing?',
     answer:
-      'A personal field journal about the nature of the Philippines: forests, coasts, wildlife, climate, and the people doing long-term conservation work. It is written and photographed by one person, slowly.',
+      'A personal field journal about Philippine nature: forests, coasts, wildlife, climate, and the people doing long-term conservation work. One person writes and photographs it, slowly.',
   },
   {
     question: 'Is this a conservation organisation?',
@@ -17,17 +17,17 @@ const faqs = [
   {
     question: 'Can I use the photographs?',
     answer:
-      'Personal and editorial use with credit is fine — link back to this site and name the photographer. Commercial use, prints, and campaigns need written permission. Start with the contact page.',
+      'Personal and editorial use with credit is fine. Link back to this site and name the photographer. Commercial use, prints, and campaigns need written permission. Start with the contact page.',
   },
   {
     question: 'Why are there no exact locations?',
     answer:
-      'Because attention can damage a place. Fragile trails, nesting areas, and community sites do not need a public pin. I name the region, and the rough access, and leave the rest to local guides.',
+      'Because attention can damage a place. Fragile trails, nesting areas, and community sites do not need a public pin. I name the region and rough access, and leave the rest to local guides.',
   },
   {
     question: 'Do you accept guest posts or sponsored content?',
     answer:
-      'No. Every essay is written by me, and nothing on the site is paid placement. Books and sources may be linked because they are useful, not because of an affiliate deal.',
+      'No. I write every essay, and nothing on the site is paid placement. I link books and sources because they are useful, not because of an affiliate deal.',
   },
   {
     question: 'How often do you publish?',
@@ -37,7 +37,7 @@ const faqs = [
   {
     question: 'I found an error. What now?',
     answer:
-      'Tell me. Send the essay, the claim, and the source. Corrections are made in the text, and the date under the title changes when the essay is revised.',
+      'Tell me. Send the essay, the claim, and the source. I correct the text and change the date under the title when the essay is revised.',
   },
   {
     question: 'Can I republish an essay?',
@@ -47,12 +47,12 @@ const faqs = [
   {
     question: 'How is the site built?',
     answer:
-      'Astro, static HTML, hand-written CSS, and no tracking. Fonts are self-hosted. There is no comment system and no analytics script beyond what the host provides.',
+      'Astro, static HTML, hand-written CSS, and no tracking. Fonts are self-hosted. It has no comment system and no analytics script beyond what the host provides.',
   },
   {
     question: 'How do I support the work?',
     answer:
-      'Read it, share it, and support the organisations named in the essays. If you want to support the journal itself, the best route is commissioning a piece or licensing a photograph.',
+      'Read it, share it, and support the organisations named in the essays. If you want to support the journal itself, commission a piece or license a photograph.',
   },
 ];
 ---
@@ -67,7 +67,7 @@ const faqs = [
         <h1>Before you ask.</h1>
       </div>
       <p class="page-deck">
-        The short answers to the things people email about most. If yours is not here, the
+        The short answers to the things people email about most. If yours isn't here, the
         contact page is open.
       </p>
     </div>
@@ -98,15 +98,15 @@ const faqs = [
         <h2>Ask directly.</h2>
         <p>
           If your question is about a specific essay, include the title. If it is about a
-          place, include the region — not the exact coordinates.
+          place, name the region, not the exact coordinates.
         </p>
         <a class="btn btn--ghost" href={`mailto:${SITE.email}`}>Email {SITE.email}</a>
       </div>
       <div class="split-body">
         <h2>Wrong facts get fixed.</h2>
         <p>
-          Send the essay, the claim, and a source. Corrections are made in the text and noted
-          at the bottom of the essay with the date they were made.
+          Send the essay, the claim, and a source. I correct the text and change the date
+          under the title when the essay is revised.
         </p>
         <a class="link-arrow" href={url('/contact/')}>Send a correction</a>
       </div>

@@ -30,28 +30,28 @@ A machine made of soil, stone, water, rice, and generations of agreements. It mo
 
 ## The system behind the view
 
-Terraces work because the whole watershed works. The forest above the fields catches rain. Streams and canals carry it down. Farmers open and close gates in a schedule that has to be coordinated across the entire terrace cluster. One person taking too much water affects everyone below.
+Terraces work because the whole watershed works: the forest above the fields catches rain, streams and canals carry it down, and farmers open and close gates on a schedule that has to be coordinated across the entire terrace cluster. One person taking too much water affects everyone below.
 
 This is water governance, soil conservation, and food production in one shape. The walls hold slopes that would otherwise slide. The ponded water is a growing environment, not a mirror.
 
-The Ifugao rice terraces are the best-known example, and they are recognised as a UNESCO World Heritage landscape. But terraces exist across the Cordillera and other parts of Asia, each adapted to local rainfall, slope, and soil. The common ingredient is long-term collective management.
+The Ifugao rice terraces are the best-known example, inscribed on UNESCO's World Heritage List. But terraces exist across the Cordillera and other parts of Asia, each adapted to local rainfall, slope, and soil. The common ingredient is long-term collective management.
 
 ## The problem with "picturesque"
 
-When a working landscape becomes a picture, the picture starts to compete with the work. Tourists want the greenest possible terrace. That usually means the fields are flooded and the rice is young. But a working terrace has seasons: bare earth, water, seedlings, grain, stubble, fallow. The postcard is only one week of the year.
+When a working farm becomes a picture, the picture starts to compete with the work. Tourists want the greenest possible terrace. That usually means flooded fields and young rice. But a working terrace has seasons: bare earth, water, seedlings, grain, stubble, fallow. The postcard is only one week of the year.
 
-Terrace farming is also hard, repetitive, and often less lucrative than other work. Young people leave. Walls collapse. If the fields stop being farmed, the system stops being maintained, and the scenery begins to fail.
+Terrace farming is also hard, repetitive, and often less lucrative than other work. Young people leave and walls collapse. If the farming stops, maintenance stops, and the scenery begins to fail.
 
 > The view is a by-product. The maintenance is the point.
 
-## Visiting a working landscape
+## Visiting a working farm
 
-A terraced landscape is a workplace, and the etiquette follows from that. Local guides get hired and local producers get bought from. Paddies and terrace walls are not walked across without permission. People working in a rice field get asked before they are photographed. Paths are the way through, because the terraces are infrastructure and not a set. And the greenest photograph is not necessarily the most honest one.
+A terraced farm is a workplace, and the etiquette follows from that. Visitors hire local guides and buy from local producers. Nobody crosses a paddy or terrace wall without permission. Photographers ask before they photograph people working in a rice field. Paths are the way through, because the terraces are infrastructure and not a set. And the greenest photograph is not necessarily the most honest one.
 
 ## What the terraces teach
 
 Conservation is not always a fence. Sometimes it is a practice: a way of moving water, a way of sharing labour, a way of passing knowledge down. The terraces are not untouched nature. They are a relationship between people and a slope, maintained for centuries, and the maintenance is the whole thing.
 
-That is a more useful model than pristine wilderness. The Philippines is full of landscapes that people have shaped and kept alive. The question is whether a landscape can keep being lived in, which is harder than the question of whether humans belong in nature, and more useful.
+That is a more useful model than pristine wilderness. The Philippines is full of places that people have shaped and kept alive. The question is whether people can keep living in a place, which is harder than asking whether humans belong in nature, and more useful.
 
 The terraces are one answer, and they are still being worked out. The walls stand because people keep showing up to fix them.

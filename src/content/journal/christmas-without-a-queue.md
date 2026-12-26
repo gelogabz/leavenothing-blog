@@ -44,13 +44,13 @@ The municipal tree is a cone of light strips with a star on top, blue-white agai
 
 The city serves Christmas in rooms: a mall for the presents, a church for the mass. You drive between them and arrive twice, as a customer and then as a parishioner.
 
-Here the tree stands on the plaza, the flag flies over it, Rizal has his plinth on it, and the church is across the road. One evening covers the lot. You buy a balloon at the gate, walk twenty metres, and you are in the churchyard with everyone else.
+Here the tree stands on the plaza, the flag flies over it, Rizal has his plinth, and the church is across the road. One evening covers the lot. You buy a balloon at the gate, walk twenty metres, and you are in the churchyard with everyone else.
 
 ## The church
 
-Lights outline the parish church from the steps to the cross, and the effect is closer to drawing than decoration, the building traced onto the dark. Blue lights hang in sheets from an arch over the gate, with balloons tied off underneath. On the evening I went the steps and the gate were both full, and people had come straight from work in the clothes they had worn all day.
+Lights outline the parish church from the steps to the cross, and the effect is closer to drawing than decoration: the building traced onto the dark. Blue lights hang in sheets from an arch over the gate, with balloons tied off underneath. On the evening I went the steps and the gate were both full, and people had come straight from work in the clothes they had worn all day.
 
-I have two Decembers of this church in my folders. In one, a neon greeting hangs over the door. In the other the greeting is gone and the lights have been redone in blue. Same building, same crowd, different year, and no argument about it that I could see.
+I have two Decembers of this church in my folders. In one, a neon greeting hangs over the door. In the other the greeting is gone and someone has redone the lights in blue. Same building, same crowd, different year, and no argument about it that I could see.
 
 ## Six pigs, one afternoon
 

@@ -63,7 +63,7 @@ Everything that came later landed on top of this. The jar is where the history o
 
 ## Then the map arrived
 
-One of the photographs here shows a world map on a wall at Manila Ocean Park, of all places. It is Ortelius, 1570, and across the southern ocean run four words: *Terra Australis Nondum Cognita*. The southern land, not yet known. The map shows a world that had found its edges and was still filling in the bottom half.
+A world map hangs on a wall at Manila Ocean Park, of all places. It is Ortelius, 1570, and across the southern ocean run four words: *Terra Australis Nondum Cognita*. The southern land, not yet known. The map shows a world that had found its edges and was still filling in the bottom half.
 
 Fifty years earlier, in 1521, a Spanish expedition planted a cross in Cebu. The plaque at the pavilion now carries three dates stacked on one another. It records the baptism of Rajah Humabon, his queen, his son and daughters, and some 800 of their subjects, and notes that the site was improved in 1735. The bronze itself was cast in 1941.
 
@@ -71,9 +71,9 @@ Fifty years earlier, in 1521, a Spanish expedition planted a cross in Cebu. The 
 
 Vigan is where the mixture becomes architecture. The Mestizo Section is a National Cultural Treasure, and the city was declared a UNESCO World Heritage Site in 1999. On Calle Crisologo the houses have brick ground floors and timber upper storeys, with windows of louvred wood.
 
-Chinese-Filipino traders built them out of Spanish forms and local materials. The one in the photograph has a shop sign painted over the door. A business inside is one reason it is still standing.
+Chinese-Filipino traders built them out of Spanish forms and local materials. The one I photographed has a shop sign painted over the door. A business inside is one reason it is still standing.
 
-Cebu did the same at the scale of a district. The Parián was the Chinese quarter, and the Heritage of Cebu Monument now stands there, built between 1997 and 2000. The sculpture compresses 479 years into one mass of bronze, from the Battle of Mactan in 1521 to the beatification of Pedro Calungsod in 2000.
+Cebu repeated the mixture at the scale of a district. The Parián was the Chinese quarter, and the Heritage of Cebu Monument now stands there, built between 1997 and 2000. The sculpture compresses 479 years into one mass of bronze, from the Battle of Mactan in 1521 to the beatification of Pedro Calungsod in 2000.
 
 The convent at Lazi, in Siquijor, has a ground-floor arcade of arches. Its stone is coral, cut out of the sea and laid by Filipino hands to a Spanish plan.
 
@@ -99,7 +99,7 @@ The building outlasted all three administrations. The quarters are ruins now, wi
 
 Cagsawa is the clearest case. A Franciscan church went up in 1587, Dutch raiders burned it in 1636, and it was rebuilt in 1724. On Feb. 1, 1814, Mayon erupted and buried the church and the whole town with it. What is left is a wall, a plaque, and the volcano still standing behind them, smoking under cloud.
 
-A country also keeps its history by building a museum and putting the jar in a case. Sometimes it builds a national theatre. The Tanghalang Pambansa in Pasay was designed by Leandro Locsin, opened on Sept. 8, 1969, and paid for in part out of an American war damage fund.
+A country also keeps its history by building a museum and putting the jar in a case. Sometimes it builds a national theatre. Leandro Locsin designed the Tanghalang Pambansa in Pasay. It opened on Sept. 8, 1969, and an American war damage fund paid for part of it.
 
 Ninoy Aquino objected at the time, arguing that a country does not develop culture by putting a fifty-million-peso building on the bay. Both things were true. The building is a National Cultural Treasure now.
 

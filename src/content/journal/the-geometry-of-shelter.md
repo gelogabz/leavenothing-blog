@@ -32,7 +32,7 @@ The renovation could have stopped at restoration. Instead it cut a courtyard ope
 
 Outside, the building still speaks the language of columns, pediments, and symmetry. Inside, it speaks the language of branching, light, and growth. They are a sentence and its correction.
 
-Natural history museums tend to be built like banks: heavy, sealed, protective. This one is built like a canopy. It treats the collection as a living system rather than a warehouse of specimens, and it admits the weather it is describing. Standing under the dome, you are inside and outside at once. The sky is part of the exhibit.
+Natural history museums tend to be built like banks: heavy, sealed, protective. This one is built like a canopy. It treats the collection as a living system, not a warehouse of specimens, and it admits the weather it is describing. Standing under the dome, you are inside and outside at once. The sky is part of the exhibit.
 
 ## An arena under a heavy sky
 
@@ -48,6 +48,6 @@ The Colosseum itself is a ruin now. Stone seats, broken arches, grass growing wh
 
 None of that is a criticism. Architecture is never separate from ecology. The steel in the museum dome was mined, smelted, and shipped. The concrete in the arena was mixed from sand and aggregate, probably dug from a river somewhere in Bicol. The neoclassical facades of Manila sit on land that was once swamp and shoreline, filled and reshaped until the city could stand there. History is natural history with paperwork.
 
-What changes is whether a building works with the weather or against it. The old tropical grammar was developed before air conditioning: deep eaves, shaded arcades, courtyards, cross-ventilation, raised floors. It is still the most reliable technology we have. The museum's new dome borrows the logic of a tree. The arena borrows the logic of a Roman arcade. Both are old solutions to an old problem: how to stand under the sky without being beaten by it.
+What changes is whether a building works with the weather or against it. Builders developed the old tropical grammar before air conditioning: deep eaves, shaded arcades, courtyards, cross-ventilation, raised floors. It is still the most reliable technology we have. The museum's new dome borrows the logic of a tree. The arena borrows the logic of a Roman arcade. Both are old solutions to an old problem: how to stand under the sky without being beaten by it.
 
 I look up. At the museum, the geometry is delicate and bright, a canopy that lets the sky through. At the arena, it is heavy and repetitive, a wall of arches holding a crowd. Two buildings, two centuries, one climate. The trees were doing this long before either of them.

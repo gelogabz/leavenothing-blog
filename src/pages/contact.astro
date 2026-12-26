@@ -23,7 +23,7 @@ import { SITE, CONTACT_ENDPOINT } from '../consts';
     <div class="contact-aside">
       <h2>Direct</h2>
       <p>
-        Email is the most reliable route. I am not on social media much, and I do not answer
+        Email is the most reliable route. I'm not on social media much, and I don't answer
         cold pitches for guest posts or link insertions.
       </p>
       <a class="contact-email" href={`mailto:${SITE.email}`}>{SITE.email}</a>
@@ -85,7 +85,7 @@ import { SITE, CONTACT_ENDPOINT } from '../consts';
           id="contact-message"
           name="message"
           rows="7"
-          placeholder="Where the place is, what you noticed, and why it matters."
+          placeholder="The place or essay, what you noticed, and why you're writing."
           required
         ></textarea>
       </div>
@@ -94,7 +94,7 @@ import { SITE, CONTACT_ENDPOINT } from '../consts';
         {
           CONTACT_ENDPOINT
             ? 'Your message goes to a form relay. No tracking pixels, no newsletter signup.'
-            : `This prototype opens your mail app. If that fails, write to ${SITE.email} directly.`
+            : `This form opens your mail app. If that fails, write to ${SITE.email} directly.`
         }
       </p>
 

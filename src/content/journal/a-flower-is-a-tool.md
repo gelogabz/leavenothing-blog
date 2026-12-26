@@ -40,7 +40,7 @@ gallery:
     caption: "Ten thousand roses that will never wilt, Cordova, Cebu."
 ---
 
-Rain lilies only show up after it rains. You will not see them on a dry week, and you cannot plan for them; they come up fast, open, and then they are done, sometimes within a day. People plant them anyway. I keep a photograph of some on a wet path because the timing of the whole thing is the point.
+Rain lilies only show up after it rains. You will not see them on a dry week, and you cannot plan for them; they come up fast, open, and then they are done, sometimes within a day. People plant them anyway. I keep a photograph of some on a wet path because the timing is the point.
 
 A flower that lasts one day looks, from the outside, like waste.
 
@@ -48,7 +48,7 @@ A flower that lasts one day looks, from the outside, like waste.
 
 The pretty part of a flower exists for one reason, and it is not us. A flower is a reproductive organ. The petals, the colour, the scent, the nectar all serve one mechanism: getting pollen from one plant to another, usually by hiring an animal to carry it.
 
-The colour is advertising. The scent is advertising too. The nectar is the fee. A bee that flies in and leaves covered in pollen has been paid, and the flower has got what it wanted. Insects read colour and smell extremely well and think about food constantly, which is what makes the arrangement work.
+The colour is advertising; the scent is advertising too. The nectar is the fee. A bee that flies in and leaves covered in pollen has been paid, and the flower has got what it wanted. Insects read colour and smell extremely well and think about food constantly, which is what makes the arrangement work.
 
 Once you know that, a flowerbed stops being a painting and starts being a market.
 
@@ -56,7 +56,7 @@ Once you know that, a flowerbed stops being a painting and starts being a market
 
 The clearest example in my own photographs is bougainvillea, which grows over fences and trailheads all over the country. The bright pink sheets that look like a profusion of petals are not petals. They are bracts, modified leaves that changed colour to do a flower's job. The actual flowers are the small, pale, unremarkable things tucked inside them.
 
-It is efficient rather than dishonest. A leaf does the job as long as something with wings finds it convincing.
+It is efficient, and there is nothing dishonest about it. A leaf does the job as long as something with wings finds it convincing.
 
 The hydrangea works the same trick from a different direction. Its colour is not fixed at all. In acid soil the heads come out blue; in alkaline soil the same plant goes pink. Change the ground and you change the colour. What a garden calls beauty is chemistry responding to the soil underneath it.
 
@@ -70,7 +70,7 @@ That is why flowers are short. Permanence was never part of the design brief. A 
 
 I notice this most in the flowers that did not need to be invited. The beach morning glory covers bare sand just above the tide line all around the country, holding the surface down with runners and opening pink trumpets that shut by afternoon. Nobody waters it. It stabilises loose sand while it looks like decoration.
 
-Bougainvillea turns up on a wall by a trailhead. Lantana shows up in a fence line with orange and yellow clusters on the same bush. Nobody planted those either. They are working the ground they were given.
+Bougainvillea turns up on a wall by a trailhead; lantana shows up in a fence line, orange and yellow clusters on the same bush. Nobody planted either of them. They are working the ground they were given.
 
 ## The rose and the windows
 
@@ -82,9 +82,9 @@ Put a flower next to a building and the flower usually wins the eye. It wins wit
 
 ## A field of roses that will never wilt
 
-The strangest flower photograph I own was taken in Cordova, in Cebu. A field of white roses on tall stems, running to a small hut at the edge of the sea. Ten thousand of them, and every single one is artificial.
+I took the strangest flower photograph I own in Cordova, in Cebu. A field of white roses on tall stems, running to a small hut at the edge of the sea. Ten thousand of them, and every single one is artificial.
 
-They will never wilt. They have no scent, and no bee has any use for them, and nothing about them changes with the season or the soil or the rain. They are exactly as beautiful the day I saw them as they will be in ten years. That is the entire commercial proposition.
+They will never wilt. They have no scent, and no bee has any use for them, and nothing about them changes with the season, soil, or rain. They are exactly as beautiful the day I saw them as they will be in ten years. That is the entire commercial proposition.
 
 I expected to find the field cheap and I mostly did. Then I stood there for a while. Everything we do to hold on to beauty is a version of this: cut flowers in vases, photographs, plastic roses lit at night by the sea. Wanting the bloom without the falling.
 
@@ -96,6 +96,6 @@ The flowers keep saying the same thing and it takes a while to hear it.
 
 Beauty here is not a reward for being valuable. It is a working part: a sign, a lure, a small piece of engineering the plant can afford to make once and throw away. It does not need to last, because it has already done its job the moment something with wings comes close enough.
 
-We read the shortness of a flower as loss. That reading is ours, not the flower's. The rain lily does not mind that it is gone by Thursday. It was never trying to be remembered. It was trying to make one more rain lily, and it did, and it did it by being briefly and unreasonably beautiful.
+We read the shortness of a flower as loss. That reading belongs to us. The rain lily does not mind that it is gone by Thursday. It was never trying to be remembered. It was trying to make one more rain lily, and it did, by being briefly and unreasonably beautiful.
 
-The ending was always part of how they work. A bloom is a doorway, not a monument. It gets used, it closes, and the plant goes on.
+The ending was always part of how they work. A bloom is a doorway. It gets used, it closes, and the plant goes on.

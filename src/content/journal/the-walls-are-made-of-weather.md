@@ -89,10 +89,10 @@ And then there is the Little Chapel at FarmPlate, in Daraga: a small wooden buil
 
 ## What the walls are arguing
 
-A church in this country is a climate argument that has been running for four hundred years. Thick walls slow the heat. High windows pull light in and let air out. A belfry doubles as a watchtower. A hill keeps the town's flood away. Local material keeps the cost within reach. It was survival, dressed as ornament.
+A church in this country is a climate argument that has been running for four hundred years. Thick walls slow the heat, high windows pull light in and let air out, and a belfry doubles as a watchtower. A hill keeps the town's flood away, and local material keeps the cost within reach. It was survival, dressed as ornament.
 
-The materials have changed — coral to concrete, lime to cement, wood to steel — but the argument has not. How do you stand under this sky without being beaten by it? Every building in these photographs is an answer, and none of them is final.
+Coral gave way to concrete, lime to cement, wood to steel. The argument has not changed. How do you stand under this sky without being beaten by it? Every building in these photographs is an answer, and none of them is final.
 
-I photograph churches because they are the only buildings in a Philippine town old enough to have been tested. A house gets replaced. A mall gets renovated. A church gets rebuilt on the same foundation, by the same town, in whatever material the decade can afford. That makes it a record: of geology, of labour, of weather, and of the stubborn decision to keep putting a roof over the same patch of ground.
+I photograph churches because they are the only buildings in a Philippine town old enough to have been tested. A house gets replaced, a mall gets renovated, and a church gets rebuilt on the same foundation, by the same town, in whatever material the decade can afford. That makes it a record: of geology, of labour, of weather, and of the stubborn decision to keep putting a roof over the same patch of ground.
 
 The sermon ends. The weather does not.

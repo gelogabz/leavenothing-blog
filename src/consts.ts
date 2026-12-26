@@ -2,7 +2,7 @@ export const SITE = {
   name: "LeaveNothing",
   title: "LeaveNothing — Field notes on Philippine nature",
   description:
-    "A personal journal about the forests, coasts, wildlife, and people of the Philippines — and the quiet work of keeping them.",
+    "A personal journal about the forests, coasts, wildlife, and people of the Philippines, and the work it takes to keep them.",
   url: "https://gelogabz.github.io",
   locale: "en_PH",
   author: "Gelo Baring",

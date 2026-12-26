@@ -42,7 +42,7 @@ A beach can look pristine and still be in trouble. A beach can look messy, all d
 
 ## The tide as an archive
 
-Low tide is the best time to see what the coast is doing. The wet sand holds tracks, channels, shells, and the small architecture of the intertidal zone. It also holds whatever the last high water left behind.
+Low tide is the best time to see what the coast is doing. The wet sand holds tracks, channels, shells, and the small structures of the intertidal zone. It also holds whatever the last high water left behind.
 
 That is why the shoreline feels like a record. Every tide writes a new layer, and every layer includes us.
 

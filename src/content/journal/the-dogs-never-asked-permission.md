@@ -45,7 +45,7 @@ Watch a dog in a city and then watch a dog on a shore, and the difference is per
 
 ## The first thing they did was stand in the water
 
-There is a photograph I took of a dog in the shallows on Siquijor, standing still in water up to its knees, a long way from anybody. I did not tell it to. Nothing was there. It just went, and stopped, and stayed.
+There is a photograph I took of a dog in the shallows on Siquijor, standing still in water up to its knees, a long way from anybody. I did not tell it to. Nothing was there. It went, stopped, and stayed.
 
 Our two did something similar, and it was not graceful. The sea is loud, and the first wave is a shock. One of them barked at it. The other one ran at it sideways and then checked whether it had followed. For about ten minutes the sea was an emergency.
 
@@ -55,21 +55,21 @@ Then it stopped being an emergency. Water arrives and water goes. Nothing in tha
 
 The change I noticed was attention span. In the city, a walk is a hundred interruptions: a scooter, a smell, a dog, a person, a bag. A dog that stops scanning gets hit. So they scanned, constantly, at eye level.
 
-On a shore there is nothing to scan. The horizon does not move. So they went low. They put their heads down and read the beach the way you read a letter, every square metre, every smell, every mark. These are the same animals. They just stopped watching the traffic and started reading the mail.
+On a shore there is nothing to scan. The horizon does not move. So they went low. They put their heads down and read the beach the way you read a letter, every square metre, every smell, every mark. These are the same animals. They stopped watching the traffic and started reading the mail.
 
 The tiredness changed too. A city walk ends with a dog that is exercised. A beach walk ends with a dog asleep on its side under a bench, wet, sand in its eyebrows, gone.
 
 ## The dogs who were already free
 
-Not every dog here lives in a house. Most of them don't. They have names and nobody owns them on paper. They stand in the shallows on hot afternoons because the water is cooler than the road. They walk the low tide flats because there is food there. They sleep in the shadow of a boat. They go where they like.
+Not every dog here lives in a house. Most of them don't. They have names and nobody owns them on paper. They stand in the shallows on hot afternoons because the water is cooler than the road, and they walk the low-tide flats because there is food there. They sleep in the shadow of a boat and go where they like.
 
-I do not want to pretend this is a paradise. A free dog in a Philippine town lives a shorter, harder life than a dog in an air-conditioned flat, and it meets the road, and the road wins. But out here a dog is treated as a neighbour more than as property. It belongs to the street. People feed it because it is thin. It sleeps where it wants.
+I do not want to overstate it. A free dog in a Philippine town lives a shorter, harder life than a dog in an air-conditioned flat; it meets the road, and the road wins. But out here people treat a dog as a neighbour more than as property. It belongs to the street, people feed it because it is thin, and it sleeps where it wants.
 
 When I photograph the loose dogs, the one in the shallows and the tan one on the flats, I am photographing an animal that has never once been told where to go.
 
 ## What they still don't understand
 
-They still do not understand the point of rain. They still think the loudest thing in the world is a motorbike. They still stop at the edge of the water when the swell is big and look back at me to check whether this is allowed. That look is the last of the city, and it is fading, and I am in no hurry for it to go.
+They still do not understand the point of rain. They still think the loudest thing in the world is a motorbike. They still stop at the edge of the water when the swell is big and look back at me to check whether this is allowed. That look is the last of the city. It is fading, and I am in no hurry for it to go.
 
 What they have learned instead is that the outside is a place with a floor and weather and water, and nobody is waiting to tell them what to do.
 
