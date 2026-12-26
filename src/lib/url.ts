@@ -1,4 +1,4 @@
-import { applyBase, removeBase } from './base-path';
+import { applyBase, removeBase } from "./base-path";
 
 /**
  * Base-aware link helpers.
@@ -6,7 +6,7 @@ import { applyBase, removeBase } from './base-path';
  * `import.meta.env.BASE_URL` is `/` in local dev unless a base is configured,
  * and always ends with a slash. The pure logic lives in `base-path.ts`.
  */
-const BASE = (import.meta.env.BASE_URL ?? '/').replace(/\/$/, '');
+const BASE = (import.meta.env.BASE_URL ?? "/").replace(/\/$/, "");
 
 export function url(path: string): string {
   return applyBase(BASE, path);

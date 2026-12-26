@@ -24,7 +24,7 @@ gallery:
     caption: "The last walk before dark."
 ---
 
-The first time you join a coastal cleanup, the scale is shocking. Not the amount of trash. The amount of *specific* trash. Bottles with labels from other countries. Flip-flops without pairs. Fishing line. Sachets. A toothbrush. A toy. A shoe.
+The first time you join a coastal cleanup, the scale is shocking. Not the amount of trash. The amount of _specific_ trash. Bottles with labels from other countries. Flip-flops without pairs. Fishing line. Sachets. A toothbrush. A toy. A shoe.
 
 You fill a sack, then another, and the beach looks almost the same. The tide keeps bringing more.
 

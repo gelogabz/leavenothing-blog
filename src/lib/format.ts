@@ -1,17 +1,17 @@
-import { TOPIC_META } from '../consts';
+import { TOPIC_META } from "../consts";
 
 const WORDS_PER_MINUTE = 220;
 
-const shortDate = new Intl.DateTimeFormat('en-PH', {
-  day: 'numeric',
-  month: 'short',
-  year: 'numeric',
+const shortDate = new Intl.DateTimeFormat("en-PH", {
+  day: "numeric",
+  month: "short",
+  year: "numeric",
 });
 
-const longDate = new Intl.DateTimeFormat('en-PH', {
-  day: 'numeric',
-  month: 'long',
-  year: 'numeric',
+const longDate = new Intl.DateTimeFormat("en-PH", {
+  day: "numeric",
+  month: "long",
+  year: "numeric",
 });
 
 export function formatDate(date: Date): string {
@@ -32,10 +32,13 @@ export function tagSlug(tag: string): string {
   return tag
     .toLowerCase()
     .trim()
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-+|-+$/g, '');
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "");
 }
 
 export function tagLabel(tag: string): string {
-  return TOPIC_META[tag]?.label ?? tag.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
+  return (
+    TOPIC_META[tag]?.label ??
+    tag.replace(/-/g, " ").replace(/\b\w/g, (c) => c.toUpperCase())
+  );
 }

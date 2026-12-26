@@ -1,5 +1,5 @@
-import { TOPIC_META } from '../consts';
-import type { Post } from './posts';
+import { TOPIC_META } from "../consts";
+import type { Post } from "./posts";
 
 export interface TopicSummary {
   key: string;

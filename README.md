@@ -13,14 +13,14 @@ through `url()` in `src/lib/url.ts`, which prefixes the base.
 
 ## Stack
 
-| Piece | Choice |
-|---|---|
-| Framework | Astro 7 (static output, zero client framework) |
-| Content | Astro content collections, Markdown |
-| Images | `astro:assets` → responsive WebP via Sharp |
-| Fonts | Self-hosted Newsreader (display) + Inter (UI) via Fontsource |
-| Feeds | `@astrojs/rss`, `@astrojs/sitemap` |
-| JS | Small inline scripts only: theme toggle, mobile menu, gallery filter/lightbox |
+| Piece     | Choice                                                                        |
+| --------- | ----------------------------------------------------------------------------- |
+| Framework | Astro 7 (static output, zero client framework)                                |
+| Content   | Astro content collections, Markdown                                           |
+| Images    | `astro:assets` → responsive WebP via Sharp                                    |
+| Fonts     | Self-hosted Newsreader (display) + Inter (UI) via Fontsource                  |
+| Feeds     | `@astrojs/rss`, `@astrojs/sitemap`                                            |
+| JS        | Small inline scripts only: theme toggle, mobile menu, gallery filter/lightbox |
 
 No Bootstrap, no jQuery, no analytics, no tracking pixels, no comment system.
 
@@ -78,7 +78,7 @@ heroImage: ../../assets/photography/05-pines-in-fog.jpg
 heroAlt: "Describe the image for screen readers."
 tags: ["forests", "philippines", "climate"]
 draft: false
-gallery:                         # optional
+gallery: # optional
   - src: ../../assets/photography/11-morning-sun.jpg
     alt: "Sun through morning cloud."
     caption: "Optional caption."
@@ -107,10 +107,10 @@ The gallery filter and lightbox are in `src/components/PhotoGallery.astro`.
 
 Optional environment variables (set in the host's dashboard, not committed):
 
-| Variable | Effect |
-|---|---|
-| `PUBLIC_NEWSLETTER_ENDPOINT` | Enables the footer signup form. Without it, the footer shows a mailto fallback. |
-| `PUBLIC_CONTACT_ENDPOINT` | Enables the contact form POST. Without it, the form opens the visitor's mail app. |
+| Variable                     | Effect                                                                            |
+| ---------------------------- | --------------------------------------------------------------------------------- |
+| `PUBLIC_NEWSLETTER_ENDPOINT` | Enables the footer signup form. Without it, the footer shows a mailto fallback.   |
+| `PUBLIC_CONTACT_ENDPOINT`    | Enables the contact form POST. Without it, the form opens the visitor's mail app. |
 
 Site name, description, email, navigation, and topic metadata are in `src/consts.ts`.
 
@@ -130,9 +130,9 @@ Because this is a project site, root-relative links must include `/leavenothing-
 helper instead of hard-coding paths:
 
 ```ts
-import { url } from '../lib/url';
+import { url } from "../lib/url";
 
-url('/journal/'); // "/leavenothing-blog/journal/"
+url("/journal/"); // "/leavenothing-blog/journal/"
 ```
 
 `astro:assets` already prefixes generated image URLs. If you add a hard-coded `href="/..."` or

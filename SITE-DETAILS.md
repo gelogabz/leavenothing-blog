@@ -9,40 +9,40 @@ All routes are served under the GitHub Pages base path: `https://gelogabz.github
 Internal links are generated with `url()` from `src/lib/url.ts`, which wraps the pure helpers
 in `src/lib/base-path.ts` (unit-tested by `npm test`).
 
-| Route | File | Notes |
-|---|---|---|
-| `/` | `src/pages/index.astro` | Hero, intro, featured post, recent posts, photo strip, topics, about teaser |
-| `/journal/` | `src/pages/journal/index.astro` | Lead essay + archive list + subject split |
-| `/journal/[slug]/` | `src/pages/journal/[slug].astro` | Essay: hero image, TOC, prose, gallery, tags, prev/next, related |
-| `/tags/[tag]/` | `src/pages/tags/[tag].astro` | One page per tag used by a published post |
-| `/topics/` | `src/pages/topics/index.astro` | Topic index with counts + latest essays |
-| `/photography/` | `src/pages/photography.astro` | Filterable 97-photo archive with lightbox |
-| `/about/` | `src/pages/about.astro` | Author, purpose, working principles, collaboration |
-| `/resources/` | `src/pages/resources.astro` | Government, history and heritage, data, organisations, practice |
-| `/contact/` | `src/pages/contact.astro` | Email + form; without an endpoint, the form composes a readable mailto |
-| `/faq/` | `src/pages/faq.astro` | 10 questions, native `<details>` accordion |
-| `/404` | `src/pages/404.astro` | Static not-found page |
-| `/rss.xml` | `src/pages/rss.xml.ts` | Published posts, newest first |
-| `/sitemap-index.xml` | generated | `@astrojs/sitemap` |
+| Route                | File                             | Notes                                                                       |
+| -------------------- | -------------------------------- | --------------------------------------------------------------------------- |
+| `/`                  | `src/pages/index.astro`          | Hero, intro, featured post, recent posts, photo strip, topics, about teaser |
+| `/journal/`          | `src/pages/journal/index.astro`  | Lead essay + archive list + subject split                                   |
+| `/journal/[slug]/`   | `src/pages/journal/[slug].astro` | Essay: hero image, TOC, prose, gallery, tags, prev/next, related            |
+| `/tags/[tag]/`       | `src/pages/tags/[tag].astro`     | One page per tag used by a published post                                   |
+| `/topics/`           | `src/pages/topics/index.astro`   | Topic index with counts + latest essays                                     |
+| `/photography/`      | `src/pages/photography.astro`    | Filterable 97-photo archive with lightbox                                   |
+| `/about/`            | `src/pages/about.astro`          | Author, purpose, working principles, collaboration                          |
+| `/resources/`        | `src/pages/resources.astro`      | Government, history and heritage, data, organisations, practice             |
+| `/contact/`          | `src/pages/contact.astro`        | Email + form; without an endpoint, the form composes a readable mailto      |
+| `/faq/`              | `src/pages/faq.astro`            | 10 questions, native `<details>` accordion                                  |
+| `/404`               | `src/pages/404.astro`            | Static not-found page                                                       |
+| `/rss.xml`           | `src/pages/rss.xml.ts`           | Published posts, newest first                                               |
+| `/sitemap-index.xml` | generated                        | `@astrojs/sitemap`                                                          |
 
 ## Content inventory
 
 Twelve essays, all illustrated with the author's photographs:
 
-| Post | Date | Tags | Hero |
-|---|---|---|---|
-| `christmas-without-a-queue` | 2026-12-16 | people, philippines | 91-christmas-tree-parol |
-| `everything-came-from-somewhere` | 2026-12-01 | philippines, people, architecture | 82-philippine-flag |
-| `the-dogs-never-asked-permission` | 2026-11-28 | people, philippines, coasts | 46-dog-beach-walk-sunset |
-| `a-flower-is-a-tool` | 2026-11-27 | wildlife, philippines, photography | 64-morning-glory-catanduanes |
-| `the-walls-are-made-of-weather` | 2026-11-26 | architecture, philippines, people, climate | 40-daraga-church-mayon |
-| `the-geometry-of-shelter` | 2026-11-26 | architecture, philippines, people, climate | 13-nmnh-tree-of-life |
-| `what-the-fog-hides` | 2026-11-24 | forests, philippines, climate | 05-pines-in-fog |
-| `a-mountain-is-not-a-backdrop` | 2026-11-18 | photography, people, philippines | 30-mayon-clear |
-| `the-shoreline-remembers` | 2026-11-10 | coasts, climate, people | 23-low-tide |
-| `terraces-are-a-technology` | 2026-10-28 | people, philippines, climate | 06-terraces |
-| `small-flowers-whole-systems` | 2026-10-14 | wildlife, philippines, photography | 27-rain-lilies |
-| `leave-nothing-but-attention` | 2026-09-30 | photography, people, climate | 34-branches-at-dusk |
+| Post                              | Date       | Tags                                       | Hero                         |
+| --------------------------------- | ---------- | ------------------------------------------ | ---------------------------- |
+| `christmas-without-a-queue`       | 2026-12-16 | people, philippines                        | 91-christmas-tree-parol      |
+| `everything-came-from-somewhere`  | 2026-12-01 | philippines, people, architecture          | 82-philippine-flag           |
+| `the-dogs-never-asked-permission` | 2026-11-28 | people, philippines, coasts                | 46-dog-beach-walk-sunset     |
+| `a-flower-is-a-tool`              | 2026-11-27 | wildlife, philippines, photography         | 64-morning-glory-catanduanes |
+| `the-walls-are-made-of-weather`   | 2026-11-26 | architecture, philippines, people, climate | 40-daraga-church-mayon       |
+| `the-geometry-of-shelter`         | 2026-11-26 | architecture, philippines, people, climate | 13-nmnh-tree-of-life         |
+| `what-the-fog-hides`              | 2026-11-24 | forests, philippines, climate              | 05-pines-in-fog              |
+| `a-mountain-is-not-a-backdrop`    | 2026-11-18 | photography, people, philippines           | 30-mayon-clear               |
+| `the-shoreline-remembers`         | 2026-11-10 | coasts, climate, people                    | 23-low-tide                  |
+| `terraces-are-a-technology`       | 2026-10-28 | people, philippines, climate               | 06-terraces                  |
+| `small-flowers-whole-systems`     | 2026-10-14 | wildlife, philippines, photography         | 27-rain-lilies               |
+| `leave-nothing-but-attention`     | 2026-09-30 | photography, people, climate               | 34-branches-at-dusk          |
 
 Six posts carry a three-image gallery from the same photo library. The others vary: `the-geometry-of-shelter` uses one gallery image, `the-dogs-never-asked-permission` seven, `the-walls-are-made-of-weather` eight, `a-flower-is-a-tool` nine. All copy is original
 prototype content; no legacy text was carried over verbatim except the name and general mission.
@@ -61,15 +61,15 @@ coast, water, plants, people, pets, flowers, built, churches, history, celebrati
 
 Deliberately overrides the workspace Suger palette. This is a nature journal, not a SaaS product.
 
-| Token | Light | Dark |
-|---|---|---|
-| Background | `#f5f2e9` (warm paper) | `#0d1310` |
-| Surface | `#fbf9f3` | `#131b16` |
-| Text | `#161c18` | `#eef1e8` |
-| Muted text | `#5a665d` | `#9aa79b` |
-| Brand green | `#1e3a2c` | `#b7d3b8` |
-| Accent (green) | `#2f6b5a` | `#86c9aa` |
-| Footer | `#14251b` | `#080d0a` |
+| Token          | Light                  | Dark      |
+| -------------- | ---------------------- | --------- |
+| Background     | `#f5f2e9` (warm paper) | `#0d1310` |
+| Surface        | `#fbf9f3`              | `#131b16` |
+| Text           | `#161c18`              | `#eef1e8` |
+| Muted text     | `#5a665d`              | `#9aa79b` |
+| Brand green    | `#1e3a2c`              | `#b7d3b8` |
+| Accent (green) | `#2f6b5a`              | `#86c9aa` |
+| Footer         | `#14251b`              | `#080d0a` |
 
 - Display type: **Newsreader** (variable, self-hosted)
 - UI/body type: **Inter** (variable, self-hosted)

@@ -4,33 +4,33 @@ Current state of the rebuilt Astro site. Replaces the 2022 static HTML/Bootstrap
 
 ## Pages
 
-| Feature | Status | Where |
-|---|---|---|
-| Home page with photographic hero | Done | `src/pages/index.astro` |
-| Intro statement + stats (essays, photos, subjects) | Done | `src/pages/index.astro` |
-| Featured essay block | Done | `src/pages/index.astro` |
-| Recent essay cards | Done | `src/pages/index.astro` |
-| Photo strip (6 featured images) | Done | `src/pages/index.astro` |
-| Subject index with counts | Done | `src/pages/index.astro`, `/topics/` |
-| About teaser + author section | Done | `src/pages/index.astro`, `/about/` |
-| Journal archive | Done | `src/pages/journal/index.astro` |
-| Essay template: hero, TOC, prose, gallery, tags, prev/next, related | Done | `src/pages/journal/[slug].astro` |
-| Tag pages (one per used tag) | Done | `src/pages/tags/[tag].astro` |
-| Photography archive with filters | Done | `src/pages/photography.astro`, `src/components/PhotoGallery.astro` |
-| Photo lightbox | Done | Native `<dialog>` in `PhotoGallery.astro` |
-| Resources / source list | Done | `src/pages/resources.astro` |
-| Contact page + form | Done (readable mailto fallback) | `src/pages/contact.astro` |
-| FAQ accordion | Done | `src/pages/faq.astro` |
-| 404 page | Done | `src/pages/404.astro` |
-| RSS feed | Done | `src/pages/rss.xml.ts` |
-| Sitemap | Done | `@astrojs/sitemap` |
-| Dark/light theme with system preference + toggle | Done | `src/layouts/BaseLayout.astro`, `Header.astro` |
-| Mobile menu | Done | `Header.astro` |
-| Hero entrance animation (single, home only) | Done | `global.css` |
-| Shared image width ladder + single quality | Done | `src/lib/images.ts` |
-| Per-essay `sources` field, rendered as a Sources block | Done | `content.config.ts`, `[slug].astro` |
-| Unit tests for base-path helpers | Done | `test/base-path.test.ts` (`npm test`) |
-| Footer cross-link to the portfolio | Done | `Footer.astro` — links to `gelogabz.github.io/gelobaring-intro/` |
+| Feature                                                             | Status                          | Where                                                              |
+| ------------------------------------------------------------------- | ------------------------------- | ------------------------------------------------------------------ |
+| Home page with photographic hero                                    | Done                            | `src/pages/index.astro`                                            |
+| Intro statement + stats (essays, photos, subjects)                  | Done                            | `src/pages/index.astro`                                            |
+| Featured essay block                                                | Done                            | `src/pages/index.astro`                                            |
+| Recent essay cards                                                  | Done                            | `src/pages/index.astro`                                            |
+| Photo strip (6 featured images)                                     | Done                            | `src/pages/index.astro`                                            |
+| Subject index with counts                                           | Done                            | `src/pages/index.astro`, `/topics/`                                |
+| About teaser + author section                                       | Done                            | `src/pages/index.astro`, `/about/`                                 |
+| Journal archive                                                     | Done                            | `src/pages/journal/index.astro`                                    |
+| Essay template: hero, TOC, prose, gallery, tags, prev/next, related | Done                            | `src/pages/journal/[slug].astro`                                   |
+| Tag pages (one per used tag)                                        | Done                            | `src/pages/tags/[tag].astro`                                       |
+| Photography archive with filters                                    | Done                            | `src/pages/photography.astro`, `src/components/PhotoGallery.astro` |
+| Photo lightbox                                                      | Done                            | Native `<dialog>` in `PhotoGallery.astro`                          |
+| Resources / source list                                             | Done                            | `src/pages/resources.astro`                                        |
+| Contact page + form                                                 | Done (readable mailto fallback) | `src/pages/contact.astro`                                          |
+| FAQ accordion                                                       | Done                            | `src/pages/faq.astro`                                              |
+| 404 page                                                            | Done                            | `src/pages/404.astro`                                              |
+| RSS feed                                                            | Done                            | `src/pages/rss.xml.ts`                                             |
+| Sitemap                                                             | Done                            | `@astrojs/sitemap`                                                 |
+| Dark/light theme with system preference + toggle                    | Done                            | `src/layouts/BaseLayout.astro`, `Header.astro`                     |
+| Mobile menu                                                         | Done                            | `Header.astro`                                                     |
+| Hero entrance animation (single, home only)                         | Done                            | `global.css`                                                       |
+| Shared image width ladder + single quality                          | Done                            | `src/lib/images.ts`                                                |
+| Per-essay `sources` field, rendered as a Sources block              | Done                            | `content.config.ts`, `[slug].astro`                                |
+| Unit tests for base-path helpers                                    | Done                            | `test/base-path.test.ts` (`npm test`)                              |
+| Footer cross-link to the portfolio                                  | Done                            | `Footer.astro` — links to `gelogabz.github.io/gelobaring-intro/`   |
 
 ## Content
 

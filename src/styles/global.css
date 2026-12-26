@@ -6,8 +6,11 @@
 :root {
   color-scheme: light;
 
-  --font-display: 'Newsreader Variable', 'Newsreader', Georgia, 'Times New Roman', serif;
-  --font-sans: 'Inter Variable', Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-display:
+    "Newsreader Variable", "Newsreader", Georgia, "Times New Roman", serif;
+  --font-sans:
+    "Inter Variable", Inter, system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", sans-serif;
 
   --bg: #f5f2e9;
   --surface: #fbf9f3;
@@ -48,7 +51,7 @@
   --step-5: clamp(3rem, 2rem + 5vw, 6.6rem);
 }
 
-[data-theme='dark'] {
+[data-theme="dark"] {
   color-scheme: dark;
 
   --bg: #0d1310;
@@ -101,10 +104,12 @@ body {
   line-height: 1.6;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
-  transition: background-color 220ms ease, color 220ms ease;
+  transition:
+    background-color 220ms ease,
+    color 220ms ease;
 }
 
-body[data-menu-open='true'] {
+body[data-menu-open="true"] {
   overflow: hidden;
 }
 
@@ -152,7 +157,7 @@ button {
   color: var(--bg);
 }
 
-[data-theme='dark'] ::selection {
+[data-theme="dark"] ::selection {
   background: var(--accent);
   color: var(--accent-ink);
 }
@@ -367,7 +372,7 @@ hr {
 }
 
 .link-arrow::after {
-  content: '→';
+  content: "→";
   transition: transform 200ms ease;
 }
 
@@ -468,7 +473,7 @@ a.tag:hover {
 }
 
 .site-nav a::after {
-  content: '';
+  content: "";
   position: absolute;
   right: 0;
   bottom: 0.2rem;
@@ -481,12 +486,12 @@ a.tag:hover {
 }
 
 .site-nav a:hover,
-.site-nav a[aria-current='page'] {
+.site-nav a[aria-current="page"] {
   color: var(--text);
 }
 
 .site-nav a:hover::after,
-.site-nav a[aria-current='page']::after {
+.site-nav a[aria-current="page"]::after {
   transform: scaleX(1);
   transform-origin: left;
 }
@@ -523,11 +528,11 @@ a.tag:hover {
 }
 
 .theme-toggle .icon-moon,
-[data-theme='dark'] .theme-toggle .icon-sun {
+[data-theme="dark"] .theme-toggle .icon-sun {
   display: none;
 }
 
-[data-theme='dark'] .theme-toggle .icon-moon {
+[data-theme="dark"] .theme-toggle .icon-moon {
   display: block;
 }
 
@@ -561,12 +566,17 @@ a.tag:hover {
 }
 
 .hero::after {
-  content: '';
+  content: "";
   position: absolute;
   inset: 0;
   z-index: -1;
   background:
-    linear-gradient(180deg, rgba(6, 10, 8, 0.15) 0%, rgba(6, 10, 8, 0.1) 35%, rgba(6, 10, 8, 0.78) 100%),
+    linear-gradient(
+      180deg,
+      rgba(6, 10, 8, 0.15) 0%,
+      rgba(6, 10, 8, 0.1) 35%,
+      rgba(6, 10, 8, 0.78) 100%
+    ),
     linear-gradient(90deg, var(--hero-scrim) 0%, rgba(9, 14, 10, 0.08) 75%);
 }
 
@@ -636,7 +646,7 @@ a.tag:hover {
 }
 
 .scroll-cue::before {
-  content: '';
+  content: "";
   width: 1px;
   height: 1.5rem;
   background: currentColor;
@@ -754,7 +764,7 @@ a.tag:hover {
 }
 
 .feature-meta > * + *::before {
-  content: '·';
+  content: "·";
   padding-right: 0.55rem;
 }
 
@@ -808,7 +818,7 @@ a.tag:hover {
 }
 
 .post-card-meta > * + *::before {
-  content: '·';
+  content: "·";
   padding-right: 0.4rem;
 }
 
@@ -1006,7 +1016,7 @@ a.tag:hover {
 }
 
 .newsletter::before {
-  content: '';
+  content: "";
   position: absolute;
   top: -30%;
   right: -10%;
@@ -1265,7 +1275,7 @@ a.tag:hover {
 }
 
 .journal-meta > * + *::before {
-  content: '·';
+  content: "·";
   padding-right: 0.4rem;
 }
 
@@ -1338,7 +1348,7 @@ a.tag:hover {
 }
 
 .post-meta > * + *::before {
-  content: '·';
+  content: "·";
   padding-right: 0.5rem;
 }
 
@@ -1434,7 +1444,7 @@ a.tag:hover {
   line-height: 0.78;
 }
 
-[data-theme='dark'] .prose > p:first-of-type::first-letter {
+[data-theme="dark"] .prose > p:first-of-type::first-letter {
   color: var(--accent);
 }
 
@@ -1661,7 +1671,7 @@ a.tag:hover {
   color: var(--text);
 }
 
-.filter-btn[aria-pressed='true'] {
+.filter-btn[aria-pressed="true"] {
   border-color: var(--text);
   background: var(--text);
   color: var(--bg);
@@ -2071,7 +2081,7 @@ a.tag:hover {
 
 .faq-icon::before,
 .faq-icon::after {
-  content: '';
+  content: "";
   position: absolute;
   top: 50%;
   left: 0;
@@ -2279,7 +2289,7 @@ a.tag:hover {
     box-shadow: var(--shadow);
   }
 
-  .site-nav[data-open='true'] {
+  .site-nav[data-open="true"] {
     display: flex;
   }
 
@@ -2298,7 +2308,7 @@ a.tag:hover {
     display: none;
   }
 
-  .site-nav a[aria-current='page'] {
+  .site-nav a[aria-current="page"] {
     color: var(--accent);
   }
 

@@ -1,9 +1,9 @@
-import rss from '@astrojs/rss';
-import type { APIContext } from 'astro';
+import rss from "@astrojs/rss";
+import type { APIContext } from "astro";
 
-import { SITE } from '../consts';
-import { getPublishedPosts } from '../lib/posts';
-import { url } from '../lib/url';
+import { SITE } from "../consts";
+import { getPublishedPosts } from "../lib/posts";
+import { url } from "../lib/url";
 
 export async function GET(context: APIContext) {
   const posts = await getPublishedPosts();
@@ -22,6 +22,6 @@ export async function GET(context: APIContext) {
       categories: post.data.tags,
       author: SITE.email,
     })),
-    customData: '<language>en-ph</language>',
+    customData: "<language>en-ph</language>",
   });
 }

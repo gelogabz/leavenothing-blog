@@ -63,7 +63,7 @@ Everything that came later landed on top of this. The jar is where the history o
 
 ## Then the map arrived
 
-A world map hangs on a wall at Manila Ocean Park, of all places. It is Ortelius, 1570, and across the southern ocean run four words: *Terra Australis Nondum Cognita*. The southern land, not yet known. The map shows a world that had found its edges and was still filling in the bottom half.
+A world map hangs on a wall at Manila Ocean Park, of all places. It is Ortelius, 1570, and across the southern ocean run four words: _Terra Australis Nondum Cognita_. The southern land, not yet known. The map shows a world that had found its edges and was still filling in the bottom half.
 
 Fifty years earlier, in 1521, a Spanish expedition planted a cross in Cebu. The plaque at the pavilion now carries three dates stacked on one another. It records the baptism of Rajah Humabon, his queen, his son and daughters, and some 800 of their subjects, and notes that the site was improved in 1735. The bronze itself was cast in 1941.
 
@@ -81,11 +81,11 @@ The convent at Lazi, in Siquijor, has a ground-floor arcade of arches. Its stone
 
 None of this was a merger between equals.
 
-In the Mindanao galleries of the anthropology museum hangs *Historical Struggle*, made in 1998 by Bert Monterona, a Lumad artist. It is a long fringed cloth crowded with warriors carrying shields and spears, and soldiers in Spanish morion helmets pushing into them. The subject is a fight, not the arrival of civilisation.
+In the Mindanao galleries of the anthropology museum hangs _Historical Struggle_, made in 1998 by Bert Monterona, a Lumad artist. It is a long fringed cloth crowded with warriors carrying shields and spears, and soldiers in Spanish morion helmets pushing into them. The subject is a fight, not the arrival of civilisation.
 
 At Tirad Pass in Ilocos Sur, on Dec. 2, 1899, 60 Filipino soldiers under Gregorio del Pilar held a mountain pass against more than 500 Americans so that Emilio Aguinaldo could escape. Of the 60, 52 were killed. Del Pilar was shot through the neck. The Americans called it the Philippine Thermopylae, a compliment with a knife in it.
 
-On a rock at the site, someone has fixed a plaque with his last words: *I am surrounded by fearful odds that will overcome me and my gallant men, but I am pleased to die fighting for my beloved country.*
+On a rock at the site, someone has fixed a plaque with his last words: _I am surrounded by fearful odds that will overcome me and my gallant men, but I am pleased to die fighting for my beloved country._
 
 ## One structure, three administrations
 

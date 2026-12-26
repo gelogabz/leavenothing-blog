@@ -47,11 +47,11 @@ code — do not inline their rules elsewhere.
 These live in the **global OpenCode config**, not in this repo. Nothing is committed, and
 the project has no `.opencode/` directory by design.
 
-| Artifact | Path | Purpose |
-|---|---|---|
+| Artifact                   | Path                                                    | Purpose                                                                                      |
+| -------------------------- | ------------------------------------------------------- | -------------------------------------------------------------------------------------------- |
 | `leavenothing-essay` skill | `~/.config/opencode/skills/leavenothing-essay/SKILL.md` | Voice, standards, fact discipline, output contract. Single source of truth for essay writing |
-| `journal-writer` agent | `~/.config/opencode/agents/journal-writer.md` | End-to-end post workflow: read photos, research, draft, catalogue, verify |
-| `site-maintainer` agent | `~/.config/opencode/agents/site-maintainer.md` | Site upkeep: components, styles, routes, build health, docs |
+| `journal-writer` agent     | `~/.config/opencode/agents/journal-writer.md`           | End-to-end post workflow: read photos, research, draft, catalogue, verify                    |
+| `site-maintainer` agent    | `~/.config/opencode/agents/site-maintainer.md`          | Site upkeep: components, styles, routes, build health, docs                                  |
 
 Because they are global, both agents load in every project. Each opens with a scope check
 that stops if the working directory is not this site. Keep that guard if the prompts are
@@ -61,7 +61,7 @@ Both agents deny all `git` shell commands, and neither may edit `.github/workflo
 essay skill is loaded by the writer agent at runtime; when editing prose in the main thread,
 load it directly rather than paraphrasing it.
 
-The writing standards derive from *The Blogsmith Style Guide*, craft chapters only, with the
+The writing standards derive from _The Blogsmith Style Guide_, craft chapters only, with the
 journal's own rejections recorded at the end of the skill file (no second person, no closing
 call to action, sentence case, no SEO keyword structure).
 

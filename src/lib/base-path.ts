@@ -8,7 +8,7 @@
 
 /** Prefix a root-relative path with a base. Anything else passes through. */
 export function applyBase(base: string, path: string): string {
-  if (!path.startsWith('/')) return path;
+  if (!path.startsWith("/")) return path;
   return `${base}${path}`;
 }
 
@@ -16,5 +16,5 @@ export function applyBase(base: string, path: string): string {
 export function removeBase(base: string, pathname: string): string {
   if (!base) return pathname;
   if (pathname !== base && !pathname.startsWith(`${base}/`)) return pathname;
-  return pathname.slice(base.length) || '/';
+  return pathname.slice(base.length) || "/";
 }
